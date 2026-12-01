@@ -1,1 +1,41 @@
+!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA AI</title>
+<style>
+body{background:#101827;color:white;font-family:Arial;text-align:center;padding:20px}
+h1{color:#38a5ff}
+#chat{height:55vh;overflow:auto;background:#1d2b42;padding:12px;border-radius:12px;text-align:left}
+input{padding:14px;width:65%;border:0;border-radius:8px}
+button{padding:14px;background:#1685ff;color:white;border:0;border-radius:8px}
+.msg{background:#30435e;padding:12px;margin:8px;border-radius:8px}
+</style>
+</head>
+<body>
+<h1>🚀 NOVA AI</h1>
+<h3>आपका अपना AI Assistant</h3>
+<div id="chat"><div class="msg">नमस्ते! मैं NOVA AI हूँ। 😊</div></div>
+<input id="q" placeholder="कुछ भी पूछें">
+<button onclick="send()">Send</button>
+<script>
+function send(){
+let q=document.getElementById('q');
+if(!q.value.trim())return;
+let chat=document.getElementById('chat');
+let msg=document.createElement('div');
+msg.className='msg';
+msg.textContent='आप: '+q.value;
+chat.appendChild(msg);
+let reply=document.createElement('div');
+reply.className='msg';
+reply.textContent='NOVA AI: आपका सवाल मिल गया! असली AI जवाब के लिए API जोड़नी होगी।';
+chat.appendChild(reply);
+q.value='';
+}
+</script>
+</body>
+</html>
 
+HTML
